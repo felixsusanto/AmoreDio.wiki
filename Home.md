@@ -8,8 +8,10 @@ To do list:
 * CG Reading > Single post - password / expiry, shortcode for answers (Evan?)
 * New Resources > Question n Answers (Felix)
 * Posts > Blogs page - Styles (Felix)
-* Contact Page > to go to specific tabs functionality (Evan - done in Dev environment)
 * Migrasi data lama ke web baru (Cuha?)
 * Events page - loop past event di offset 1 dari yang terakhir di post? (Philips? Evan?)
+
+Done / To be reviewed:
+* Contact Page > to go to specific tabs functionality (Evan - done in Dev environment)
 
 Good luck!
